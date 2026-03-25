@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Style.css">
+  <title>Netflix | Clone</title>
+  <style>
+   
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <img src="assets/PICs/netflix-3-cropped.svg" alt="NETFLIX" srcset="">
+    <div class="nav-right">
+      <button class="Sign">Sign In</button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Unlimited movies, shows, and more</h1>
+      <h2>Starts at ₹149. Cancel at any time.</h2>
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+      <div class="email-box">
+        <input type="email" placeholder="Email address">
+        <button>Get Started ></button>
+      </div>
+    </div>
+  </div>
+
+    <!-- THE RED GLOW CURVE -->
+  <div class="glow-divider"></div>
+
+<div class="trandingtext">Trending Now</div>
+  <div class="slider-container" style="position: relative; width: 100%; overflow: hidden;">
+  <!-- Slide Back Button -->
+  <button class="handle prev-handle" onclick="slideLeft()">❮</button>
+  
+ <div class="trending-row" id="trendingRow">
+      <div class="card"><span>1</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABUb4fYs2p9bTihVXg5GhGL8t-w4cTuJIOPtYkR6jtrDqId4P-vxpNk4dWxCc1xUKJgkg1KFo9SxgzlpAX-4YX8u6PPhpCoP-sHk9PtBN0ocnwzJVU4fuGw9lAuplnplNKhxh.webp?r=4ca"></div>
+      <div class="card"><span>2</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYWfklg5D5btQoekHBjGHSFXDW_EezXrT97RnSaEwirkVnCt91QaQlcPWCxtfkSrW04hOcHguRrAMgyKTJzs2_PKkFkbs60DHC4.webp?r=05f"></div>
+      <div class="card"><span>3</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABUbFYNcBU1gaF6EH7bkTWUn3QmoX13ZfIY_IahHOvhPNAwqb0UQYrY1QWimr8Bp8V7Oo2UZ4ZAoHqzIvvGStYcj45EeC8v3leqI.webp?r=13c"></div>
+      <div class="card"><span>4</span><img src="https://i.pinimg.com/474x/a9/16/eb/a916ebb7b59d73a1298fa8b1360ebb42.jpg"></div>
+      <div class="card"><span>5</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABcwMiAXNKvtzgN1Kx06ht1pT-yTXiVSQy0BKogrxRHkSiGZlRtWZbq2ROt1kkWqfM2PWVvgDNFMw73KTzVFP0dnMIY1MsQEVJIeBdS5U2PG52vbiBsX9ajBuOg6ZrWR1H_X-.webp?r=df5"></div>
+      <div class="card"><span>6</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABT79Mi0iWWtYi-57TpyWlexVfLyGglHcQknKS_qF5RsRxldAflHZj1RiYT6895R-ssNAnKe-QpJV7de--OtapTkh6sGbuDOHCkq0XFA4_KVWvWDCn9_Ff9P-i2cGkBINRLBN.webp?r=09b"></div>
+      <div class="card"><span>7</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABRwCYHvOydLVAruaaaEH54F6sXscQA7EidAnOK-kF77rpLdyzZpKCV1w0fWkJESPL8jfZ6UU7nJU294L0-c6H_FG35zcLcNwxDo.webp?r=352"></div>
+      <div class="card"><span>8</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABTk_B0l_BvDJ7CQuWOAax9ZKSAe65vFGUMjAee8pcvuYXDFDvcnFaF8nOEuwxBg-TFKzHTqhdD3D7zlMsXSpA_BQTHf-ouBVNdwJIJvNQzUGje4WVrnptKL5Ywqu9hV7pg3A.webp?r=f34"></div>
+      <div class="card"><span>9</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABVbXUoTNkiWeGLsVtY9HIcuwl1a3-qGoR3UlqNqTqNaSBIYjd0DYeSO0mJcKaiMaH4AYtFRuqnHeuwcxSB3sofkfoh_zn_c9A80.webp?r=0e8"></div>
+      <div class="card"><span>10</span><img src="https://occ-0-3647-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABftpjKnHqJX4EPMORPQ4RHHTlTnPF4gpvjGNF8a3-4T34kvHLh8SPWCYBezUdm6UiTi7uWETyhWBOOjeVOg_NRArIg8xPwcIUumXxCc7DdDAzJkqk8TkTSWEYSYkOn0z36s9.webp?r=367"></div>
+    </div>
+
+  <!-- Slide Forward Button -->
+  <button class="handle next-handle" onclick="slideRight()">❯</button>
+</div>
+
+
+  <style>
+    .trandingtext{
+        font-size: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-left: 120px;
+        font-weight: 700;
+    }
+
+    .trending-row {
+        margin-left: 110px;
+      align-items: center;
+      display: flex;
+      overflow-x: auto;
+      gap: 10px;
+      padding: 20px;
+      width:81%;
+    }
+
+    .trending-row::-webkit-scrollbar { display: none; }
+
+    .card {
+    margin-right: 50px;
+      position: relative;
+      min-width: 150px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .card img {
+        
+      width: 140px;
+      border-radius: 8px;
+    }
+
+    .card span {
+    font-family: 'Bungee Outline', ;
+      position: absolute;
+      bottom: -10px;
+      left: -15px;
+      font-size: 100px;
+      font-weight: bold;
+      color: black;
+      -webkit-text-stroke: 2px white;
+    }
+
+    .card:hover {
+      transform: scale(1.15);
+      z-index: 2;
+    }
+  </style>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h1>Frequently Asked Questions</h1>
+    <div class="faq-item">What is Netflix?</div>
+    <div class="faq-item">How much does Netflix cost?</div>
+    <div class="faq-item">Where can I watch?</div>
+    <div class="faq-item">How do I cancel?</div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    Questions? Call 000-800-919-1694
+  </div>
+ 
+<script>
+const row = document.getElementById('trendingRow');
+
+function slideRight() {
+  row.scrollBy({
+    left: row.offsetWidth * 0.8, 
+    behavior: 'smooth'
+  });
+}
+
+function slideLeft() {
+  row.scrollBy({
+    left: -row.offsetWidth * 0.8, // Note the minus sign here
+    behavior: 'smooth'
+  });
+}
+
+
+</script>
+</body>
+</html>
